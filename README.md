@@ -1,5 +1,7 @@
 # Project
 
+This repo is just for testing purpose for FPRB. We are developing FirstPRBot, an internal productivity bot designed to reduce time‑to‑first‑pull‑request for Microsoft engineers. The bot monitors PR activity of new hires and sends timely reminders and insights to help them complete their first PR faster. 
+
 > This repo has been populated by an initial template to help get you started. Please
 > make sure to update the content to build a great experience for community-building.
 
